@@ -1,0 +1,141 @@
+<!--meta
+title: Записатися в автошколу онлайн — «Люкс Авто», Хмельницький
+description: Онлайн-запис в автошколу «Люкс Авто»: оберіть форму навчання, групу, філію та коробку передач, додайте фото документів — і ми надішлемо реквізити для першого платежу.
+nav: zapys
+-->
+<section class="page-hero" aria-labelledby="page-title">
+  <div class="container page-hero-grid" style="grid-template-columns:minmax(0,1fr)">
+    <div class="page-hero-copy" style="max-width:820px">
+      <ol class="breadcrumbs" aria-label="Навігаційний ланцюжок"><li><a href="index.html">Головна</a></li><li aria-current="page">Запис онлайн</li></ol>
+      <p class="eyebrow">Запис онлайн</p>
+      <h1 class="h1" id="page-title">Записатися в автошколу, <span class="mark">не виходячи з дому</span></h1>
+      <p class="lead">Заповніть анкету, додайте фото документів — і ми надішлемо на пошту реквізити для першого платежу. Так легко ще не було ніколи.</p>
+    </div>
+  </div>
+  <div class="road-line" aria-hidden="true"></div>
+</section>
+
+<section class="section">
+  <div class="container enrol-grid">
+    <div class="form-card-wrap" data-form-scope>
+      <form class="enrol-form lead-form" data-lead-form data-form-name="enrol" novalidate>
+        <input type="hidden" name="Тип заявки" value="Онлайн-запис (анкета)">
+
+        <div class="form-group">
+          <h2 class="form-group-title"><span>1</span>Контактні дані</h2>
+          <div class="field">
+            <label for="e-name">Ваше ім’я та прізвище</label>
+            <input id="e-name" name="Ім’я" type="text" autocomplete="name" required placeholder="Наприклад, Олена Коваль">
+            <p class="field-error" aria-live="polite"></p>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label for="e-phone">Номер телефону</label>
+              <input id="e-phone" name="Телефон" type="tel" inputmode="tel" autocomplete="tel" required placeholder="+38 (0__) ___-__-__" data-phone>
+              <p class="field-error" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="e-email">Email — для реквізитів оплати</label>
+              <input id="e-email" name="Email" type="email" inputmode="email" autocomplete="email" required placeholder="name@gmail.com">
+              <p class="field-error" aria-live="polite"></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <h2 class="form-group-title"><span>2</span>Навчання</h2>
+          <div class="field">
+            <label for="e-cat">Категорія</label>
+            <div class="select">
+              <select id="e-cat" name="Категорія">
+                <option>B — легковий автомобіль</option>
+                <option>A — мотоцикл</option>
+                <option>A1 — моторолер, мопед</option>
+                <option>BE — автомобіль з причепом</option>
+              </select>
+              <svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg>
+            </div>
+          </div>
+          <fieldset class="field">
+            <legend>Зручна форма навчання</legend>
+            <div class="options options-2">
+              <label class="option"><input type="radio" name="Форма навчання" value="Дистанційно" checked><span>Дистанційно</span></label>
+              <label class="option"><input type="radio" name="Форма навчання" value="Очно в класі"><span>Очно в класі</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="field">
+            <legend>Зручний час теоретичних занять</legend>
+            <div class="options options-2">
+              <label class="option"><input type="radio" name="Група" value="10:00–12:30 (понеділок, середа, п’ятниця)" checked><span>10:00–12:30<small>понеділок, середа, п’ятниця</small></span></label>
+              <label class="option"><input type="radio" name="Група" value="18:00–20:30 (понеділок, середа, п’ятниця)"><span>18:00–20:30<small>понеділок, середа, п’ятниця</small></span></label>
+              <label class="option"><input type="radio" name="Група" value="18:00–20:30 (вівторок, четвер) і 16:00–18:30 (п’ятниця)"><span>18:00–20:30<small>вівторок, четвер · п’ятниця 16:00–18:30</small></span></label>
+              <label class="option"><input type="radio" name="Група" value="10:00–13:00 (субота, неділя)"><span>10:00–13:00<small>субота, неділя</small></span></label>
+            </div>
+          </fieldset>
+          <fieldset class="field">
+            <legend>Філія</legend>
+            <div class="options">
+              <label class="option"><input type="radio" name="Філія" value="вул. Заводська, 34" checked><span>вул. Заводська, 34</span></label>
+              <label class="option"><input type="radio" name="Філія" value="вул. Р. Шухевича, 19"><span>вул. Р. Шухевича, 19</span></label>
+              <label class="option"><input type="radio" name="Філія" value="вул. Свободи, 1А"><span>вул. Свободи, 1А<small>«СВ-клуб», 4 поверх</small></span></label>
+            </div>
+          </fieldset>
+          <fieldset class="field">
+            <legend>Коробка передач, на якій бажаєте навчатися</legend>
+            <div class="options options-2">
+              <label class="option"><input type="radio" name="КПП" value="Механічна" checked><span>Механічна</span></label>
+              <label class="option"><input type="radio" name="КПП" value="Автоматична"><span>Автоматична</span></label>
+            </div>
+          </fieldset>
+        </div>
+
+        <div class="form-group">
+          <h2 class="form-group-title"><span>3</span>Документи</h2>
+          <div class="dropzone" data-dropzone>
+            <svg class="icon" aria-hidden="true"><use href="#i-upload"/></svg>
+            <strong>Перетягніть файли сюди або натисніть, щоб обрати</strong>
+            <small>Паспорт (1, 2, 11 сторінки) або ID-картка з довідкою про реєстрацію, ідентифікаційний код, медична довідка ф. 083/о. JPG, PNG або PDF, до 10 МБ.</small>
+            <input type="file" name="Документи" multiple accept="image/*,.pdf" aria-label="Завантажити документи">
+          </div>
+          <ul class="file-list" data-file-list></ul>
+          <p class="muted" style="font-size:.875rem">Завантаження файлів необов’язкове — анкету можна надіслати й без них.</p>
+        </div>
+
+        <button class="btn btn-accent btn-block btn-lg" type="submit"><span>Надіслати анкету</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        <p class="form-note">Натискаючи кнопку, ви даєте згоду на обробку персональних даних та погоджуєтесь з політикою конфіденційності.</p>
+      </form>
+      {{> form-result}}
+    </div>
+
+    <aside class="enrol-aside" aria-label="Як записатися">
+      <div class="aside-card">
+        <h2 class="h3">Як записатися дистанційно</h2>
+        <ol>
+          <li>Дайте відповіді на запитання анкети.</li>
+          <li>Завантажте відскановані або якісно сфотографовані документи.</li>
+          <li>Ми надішлемо реквізити на email — внесіть перший платіж (50%) і надішліть квитанцію чи скриншот оплати.</li>
+        </ol>
+        <p class="muted" style="font-size:.9375rem">Вітаємо — ви вже зараховані на навчання!</p>
+      </div>
+      <div class="aside-card dark">
+        <h2 class="h3">Зручніше поговорити?</h2>
+        <p>Зателефонуйте або напишіть у месенджер — допоможемо з анкетою та відповімо на запитання.</p>
+        <a class="help-phone" href="tel:+380979443300" style="font-family:var(--font-display);font-size:1.25rem;font-weight:600;color:var(--yellow-400);text-decoration:none">097 944-33-00</a>
+        <div class="messengers">
+          <a href="https://t.me/luks_avto" target="_blank" rel="noopener" class="messenger messenger-tg"><svg class="icon" aria-hidden="true"><use href="#i-telegram"/></svg>Telegram</a>
+          <a href="viber://chat?number=%2B380979443040" class="messenger messenger-viber"><svg class="icon" aria-hidden="true"><use href="#i-viber"/></svg>Viber</a>
+        </div>
+      </div>
+      <div class="aside-card">
+        <h2 class="h3">Знадобляться документи</h2>
+        <ul class="check-list" style="font-size:.9375rem">
+          <li>Паспорт: 1, 2 сторінки та прописка</li>
+          <li>Ідентифікаційний код</li>
+          <li>Довідка про місце реєстрації (якщо ID-картка)</li>
+          <li>Фото 3×4 — 1 шт.</li>
+          <li>Медична довідка (083/о)</li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+</section>

@@ -1,0 +1,52 @@
+<header class="site-header" data-header>
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="Автошкола «Люкс Авто» — на головну">
+      <img src="assets/img/logo-96.webp" width="87" height="96" alt="" class="brand-logo">
+      <span class="brand-text"><span class="brand-kicker">Автошкола</span><span class="brand-name">Люкс Авто</span></span>
+    </a>
+
+    <nav class="main-nav" aria-label="Головне меню">
+      <ul>
+        <li><a href="navchannya.html"{{nav_navchannya}}>Навчання</a></li>
+        <li><a href="posluhy.html"{{nav_posluhy}}>Послуги</a></li>
+        <li><a href="avtopark.html"{{nav_avtopark}}>Автопарк і клас</a></li>
+        <li><a href="index.html#reviews">Відгуки</a></li>
+        <li><a href="kontakty.html"{{nav_kontakty}}>Контакти</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <div class="header-phone">
+        <a href="tel:+380979443300" class="header-phone-link"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg><span>097 944-33-00</span></a>
+        <span class="header-phone-note">Консультація та запис</span>
+      </div>
+      <a href="zapys.html" class="btn btn-accent btn-sm header-cta" data-modal="lead" data-source="Шапка сайту">Записатися</a>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Відкрити меню" data-burger>
+        <svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobile-menu" hidden data-mobile-menu>
+  <nav aria-label="Мобільне меню">
+    <ul class="mobile-nav">
+      <li><a href="index.html"{{nav_home}}>Головна</a></li>
+      <li><a href="navchannya.html"{{nav_navchannya}}>Програма навчання</a></li>
+      <li><a href="posluhy.html"{{nav_posluhy}}>Додаткові послуги</a></li>
+      <li><a href="avtopark.html"{{nav_avtopark}}>Автопарк, клас і автодром</a></li>
+      <li><a href="index.html#reviews">Відгуки</a></li>
+      <li><a href="zapys.html"{{nav_zapys}}>Запис онлайн</a></li>
+      <li><a href="kontakty.html"{{nav_kontakty}}>Контакти</a></li>
+    </ul>
+  </nav>
+  <div class="mobile-menu-contacts">
+    <a href="tel:+380979443300" class="mobile-phone">+38 (097) 944-33-00</a>
+    <a href="tel:+380979443040" class="mobile-phone mobile-phone-sm">+38 (097) 944-30-40</a>
+    <div class="messengers">
+      <a href="https://t.me/luks_avto" target="_blank" rel="noopener" class="messenger messenger-tg"><svg class="icon" aria-hidden="true"><use href="#i-telegram"/></svg>Telegram</a>
+      <a href="viber://chat?number=%2B380979443040" class="messenger messenger-viber"><svg class="icon" aria-hidden="true"><use href="#i-viber"/></svg>Viber</a>
+    </div>
+    <a href="zapys.html" class="btn btn-accent btn-block" data-modal="lead" data-source="Мобільне меню">Записатися на навчання</a>
+  </div>
+</div>

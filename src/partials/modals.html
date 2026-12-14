@@ -1,0 +1,53 @@
+<dialog class="modal" id="lead-modal" aria-labelledby="lead-modal-title" data-lead-modal>
+  <div class="modal-card">
+    <button class="modal-close" type="button" aria-label="Закрити" data-close><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+    <div class="modal-head">
+      <p class="eyebrow">Запис і консультація</p>
+      <h2 class="modal-title" id="lead-modal-title" data-modal-title>Записатися на навчання</h2>
+      <p class="modal-sub">Залиште свої дані — ми зателефонуємо, відповімо на запитання та підберемо зручну групу.</p>
+    </div>
+    <form class="lead-form" data-lead-form novalidate>
+      <input type="hidden" name="Тип заявки" value="Швидка заявка">
+      <input type="hidden" name="Джерело" value="" data-source-field>
+      <div class="field">
+        <label for="m-name">Ваше ім’я</label>
+        <input id="m-name" name="Ім’я" type="text" autocomplete="given-name" required placeholder="Як до вас звертатися?">
+        <p class="field-error" aria-live="polite"></p>
+      </div>
+      <div class="field">
+        <label for="m-phone">Номер телефону</label>
+        <input id="m-phone" name="Телефон" type="tel" inputmode="tel" autocomplete="tel" required placeholder="+38 (0__) ___-__-__" data-phone>
+        <p class="field-error" aria-live="polite"></p>
+      </div>
+      <div class="field">
+        <label for="m-program">Що вас цікавить?</label>
+        <div class="select">
+          <select id="m-program" name="Програма" data-program-field>
+            <option value="Категорія B — легковий автомобіль">Категорія B — легковий автомобіль</option>
+            <option value="Категорія A — мотоцикл">Категорія A — мотоцикл</option>
+            <option value="Категорія A1 — моторолер, мопед">Категорія A1 — моторолер, мопед</option>
+            <option value="Категорія BE — автомобіль з причепом">Категорія BE — автомобіль з причепом</option>
+            <option value="Легкий старт">Програма «Легкий старт»</option>
+            <option value="Відновлення навиків водіння">Відновлення навиків водіння</option>
+            <option value="Маю запитання">Поки маю запитання</option>
+          </select>
+          <svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg>
+        </div>
+      </div>
+      <button class="btn btn-accent btn-block btn-lg" type="submit"><span>Надіслати заявку</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+      <p class="form-note">Натискаючи кнопку, ви даєте згоду на обробку персональних даних.</p>
+      <p class="form-alt">Хочете записатися одразу з документами? <a href="zapys.html">Повна онлайн-анкета</a></p>
+    </form>
+    {{> form-result}}
+  </div>
+</dialog>
+
+<dialog class="lightbox" id="lightbox" aria-label="Перегляд фото" data-lightbox>
+  <button class="lightbox-close" type="button" aria-label="Закрити" data-close><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+  <button class="lightbox-nav lightbox-prev" type="button" aria-label="Попереднє фото" data-lb-prev><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+  <figure class="lightbox-figure">
+    <img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" alt="" data-lb-img>
+    <figcaption data-lb-caption></figcaption>
+  </figure>
+  <button class="lightbox-nav lightbox-next" type="button" aria-label="Наступне фото" data-lb-next><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+</dialog>

@@ -1,0 +1,53 @@
+<section class="section section-blue final-cta" id="signup" aria-labelledby="signup-title">
+  <div class="container final-grid">
+    <div class="final-copy">
+      <p class="eyebrow">Запис на навчання</p>
+      <h2 class="h2" id="signup-title">Почніть шлях до посвідчення вже цього місяця</h2>
+      <p class="lead">Залиште заявку — ми зателефонуємо, відповімо на запитання та запишемо вас у зручну групу. Для зарахування знадобляться:</p>
+      <ul class="check-list">
+        <li>Паспорт (1, 2 сторінки та прописка) або ID-картка з довідкою про місце реєстрації</li>
+        <li>Ідентифікаційний код</li>
+        <li>Фото 3×4 — 1 шт.</li>
+        <li>Медична довідка (форма 083/о)</li>
+      </ul>
+      <ul class="contact-lines">
+        <li><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg><div><a href="tel:+380979443300">+38 (097) 944-33-00</a><br><span>або <a href="tel:+380979443040">+38 (097) 944-30-40</a></span></div></li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg><span>вул. Заводська, 34 · вул. Р. Шухевича, 19 · вул. Свободи, 1А</span></li>
+      </ul>
+    </div>
+    <div class="form-card" data-reveal>
+      <h3 class="form-card-title">Заявка на навчання</h3>
+      <p class="form-card-sub">Відповімо та підберемо групу. Це ні до чого не зобов’язує.</p>
+      <form class="lead-form" data-lead-form novalidate>
+        <input type="hidden" name="Тип заявки" value="Заявка на навчання">
+        <div class="field">
+          <label for="f-name">Ваше ім’я</label>
+          <input id="f-name" name="Ім’я" type="text" autocomplete="given-name" required placeholder="Як до вас звертатися?">
+          <p class="field-error" aria-live="polite"></p>
+        </div>
+        <div class="field">
+          <label for="f-phone">Номер телефону</label>
+          <input id="f-phone" name="Телефон" type="tel" inputmode="tel" autocomplete="tel" required placeholder="+38 (0__) ___-__-__" data-phone>
+          <p class="field-error" aria-live="polite"></p>
+        </div>
+        <div class="field">
+          <label for="f-program">Категорія або послуга</label>
+          <div class="select">
+            <select id="f-program" name="Програма">
+              <option>Категорія B — легковий автомобіль</option>
+              <option>Категорія A — мотоцикл</option>
+              <option>Категорія A1 — моторолер, мопед</option>
+              <option>Категорія BE — автомобіль з причепом</option>
+              <option>Легкий старт</option>
+              <option>Відновлення навиків водіння</option>
+            </select>
+            <svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg>
+          </div>
+        </div>
+        <button class="btn btn-accent btn-block btn-lg" type="submit"><span>Записатися</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        <p class="form-note">Натискаючи кнопку, ви даєте згоду на обробку персональних даних.</p>
+      </form>
+      {{> form-result}}
+    </div>
+  </div>
+</section>
